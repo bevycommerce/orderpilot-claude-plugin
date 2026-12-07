@@ -15,8 +15,9 @@ locations the connection reaches. `who_am_i` gives the connection's scopes, loca
 - Find a record by its name or number with `search` first. It looks in every kind of record, allows for typos,
   and finds records still in import drafts. Then get the record for its detail.
 - Use a list tool to filter or page. Lists are paged: pass `cursor` from the last answer for the next page.
-- Order and quote numbers look different from store to store (`#D1058`, `#1546`). When a number isn't found,
-  say so, and check whether the person meant another store: a connection reaches one store only.
+- A quote's number is OrderPilot's own (`#94`) until its Shopify draft exists, then the draft's name (`#D1058`);
+  an order's is its Shopify order number (`#1546`), which a store can give its own prefix or suffix. When a number
+  isn't found, say so, and check whether the person meant another store: a connection reaches one store only.
 
 ## Ask before these
 

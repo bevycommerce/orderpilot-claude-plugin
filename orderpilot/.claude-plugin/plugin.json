@@ -1,0 +1,26 @@
+{
+  "name": "orderpilot",
+  "displayName": "OrderPilot",
+  "version": "1.0.0",
+  "description": "Work in your OrderPilot store: quotes, orders, customers, catalog, purchase orders, deliveries, the Inbox, warranty claims and imports of existing records.",
+  "author": {
+    "name": "Bevy Commerce Inc.",
+    "url": "https://www.meetorderpilot.com"
+  },
+  "homepage": "https://www.meetorderpilot.com/developers-ai-agents",
+  "license": "MIT",
+  "keywords": [
+    "orderpilot",
+    "shopify",
+    "quotes",
+    "orders",
+    "purchase-orders",
+    "furniture",
+    "retail"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.meetorderpilot.com/developers-ai-agents",
+  "supportUrl": "https://www.meetorderpilot.com/support",
+  "privacyPolicyUrl": "https://www.meetorderpilot.com/privacy",
+  "termsOfServiceUrl": "https://www.meetorderpilot.com/terms"
+}

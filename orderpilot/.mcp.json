@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "orderpilot": {
+      "type": "http",
+      "url": "https://api.meetorderpilot.com/connect/mcp"
+    }
+  }
+}

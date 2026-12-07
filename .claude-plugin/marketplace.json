@@ -1,0 +1,15 @@
+{
+  "name": "orderpilot",
+  "description": "OrderPilot for Claude: the OrderPilot connector and its skill.",
+  "owner": {
+    "name": "Bevy Commerce Inc.",
+    "url": "https://www.meetorderpilot.com"
+  },
+  "plugins": [
+    {
+      "name": "orderpilot",
+      "source": "./orderpilot",
+      "description": "Work in your OrderPilot store: quotes, orders, customers, catalog, purchase orders, deliveries, the Inbox, warranty claims and imports of existing records."
+    }
+  ]
+}

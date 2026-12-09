@@ -2,7 +2,7 @@
   "name": "orderpilot",
   "displayName": "OrderPilot",
   "version": "1.0.0",
-  "description": "Work in your OrderPilot store: quotes, orders, customers, catalog, purchase orders, deliveries, the Inbox, warranty claims and imports of existing records.",
+  "description": "Ask Claude where any sale stands in your furniture store, from the deposit to the vendor’s delivery date, and have it draft quotes and replies for you to check.",
   "author": {
     "name": "Bevy Commerce Inc.",
     "url": "https://www.meetorderpilot.com"

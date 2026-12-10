@@ -13,8 +13,12 @@ locations the connection reaches. `who_am_i` gives the connection's scopes, loca
 ## Find records
 
 - Find a record by its name or number with `search` first. It looks in every kind of record, allows for typos,
-  and finds records still in import drafts. Then get the record for its detail.
-- Use a list tool to filter or page. Lists are paged: pass `cursor` from the last answer for the next page.
+  and finds records still in import drafts. Then read it with `get_record` (its `kind`, such as `quote`, and its id).
+- Use `list_records` (its `list`, such as `quotes`) to filter or page. Lists are paged: pass `cursor` from the last
+  answer for the next page.
+- A tool named `…_quote_or_order` takes a quote's or an order's id.
+- A tool whose fields include `contract` needs its contract first: call `read_tool_contract` with its name, read
+  the full text and fields it answers, and send that `contract` with each call of the tool.
 - A quote's number is OrderPilot's own (`#94`) until its Shopify draft exists, then the draft's name (`#D1058`);
   an order's is its Shopify order number (`#1546`), which a store can give its own prefix or suffix. When a number
   isn't found, say so, and check whether the person meant another store: a connection reaches one store only.
